@@ -1,4 +1,4 @@
 # apnacollege-demo
 This is my first git repository
 <br>
-Author-Vanshika pandey
+Author-Vanshika pandey (Vanshika)
